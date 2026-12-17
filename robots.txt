@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leowelton771-collab.github.io/the-home-organizer-pinterest/sitemap.xml
